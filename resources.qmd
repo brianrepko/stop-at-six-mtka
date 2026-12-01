@@ -21,6 +21,7 @@ include-in-header:
         window.location.href = link;
       }
     </script>
+    <script async src="https://js.stripe.com/v3/buy-button.js"></script>
 form:
   id: interestForm
   action: "javascript:submitForm()"
@@ -54,6 +55,19 @@ form:
           value: "updates"
 ---
 
+# Donate
+
+Thank you!
+Minnetonka Stop at Six is taking donations via Stripe.
+If you click on the button, it will take you to the donation website.
+You can also send donations to the mailing address below.
+
+<stripe-buy-button
+  buy-button-id="buy_btn_1UhvZ6Ckm7qv5NZ7LAg6sssz"
+  publishable-key="pk_live_51UeyF5Ckm7qv5NZ73b9hCMjcfJujWQ1UtHVoOpCd1rrvTlMX1ppvT7hGrBtJEeDotIzfL18PimeHiU56E9mizstD00t8WnWWTV"
+>
+</stripe-buy-button>
+
 # Get Involved
 
 Interested in helping with Minnetonka Stop at Six?
@@ -66,7 +80,7 @@ Use the form below to ask a question, express interest in volunteering, or learn
 * [Facebook](https://www.facebook.com/profile.php?id=61585776162686)
 * [Nextdoor](https://nextdoor.com/page-admin/ads-management/?profile_id=174444941)
 
-# Mailing address and donations
+# Mailing address
 
 ```
 Minnetonka Stop at Six
