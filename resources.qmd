@@ -63,7 +63,7 @@ If you click on the button, it will take you to the donation website.
 You can also send donations to the mailing address below.
 
 <stripe-buy-button
-  buy-button-id="buy_btn_1UhvZ6Ckm7qv5NZ7LAg6sssz"
+  buy-button-id="buy_btn_1UiLUhCkm7qv5NZ7KoIRSlKg"
   publishable-key="pk_live_51UeyF5Ckm7qv5NZ73b9hCMjcfJujWQ1UtHVoOpCd1rrvTlMX1ppvT7hGrBtJEeDotIzfL18PimeHiU56E9mizstD00t8WnWWTV"
 >
 </stripe-buy-button>
