@@ -13,6 +13,8 @@ website:
         text: News & Updates
       - href: resources.qmd
         text: Resources & Contact
+      - href: donations.qmd
+        text: Donations
   page-footer: "©️ 2026 Minnetonka Stop at Six"
 
 format:

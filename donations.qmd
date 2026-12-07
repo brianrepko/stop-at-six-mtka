@@ -1,0 +1,48 @@
+---
+include-in-header: 
+  text: |
+    <script async src="https://js.stripe.com/v3/buy-button.js"></script>
+---
+
+# Donate
+
+Thank you!
+
+Minnetonka Stop at Six is a 501(c)(4) organization.
+Contributions to Minnetonka Stop at Six are not tax deductible.
+Corporate donations are prohibited; personal funds must be used.
+
+By donating, you’re agreeing to the following criteria:
+
+* I am a U.S. citizen or lawfully admitted permanent resident (i.e., green card holder).
+* This contribution is made from my own funds, and funds are not being provided to me by another person or entity for the purpose of making this contribution.
+* I am making this contribution with my own personal credit card and not with a corporate or business credit card or a card issued to another person.
+* I am at least eighteen years old.
+* I am not, nor am I making this contribution on behalf of, a corporation, labor organization, national bank, foreign national without a green card, a federal contractor, or any other federally impermissible source.
+
+Minnetonka Stop at Six is taking online donations via Stripe.
+If you click on the button, it will take you to the donation website.
+You can also send donations to the mailing address below.
+
+<stripe-buy-button
+  buy-button-id="buy_btn_1UiN4ZCkm7qv5NZ77tV9kvvQ"
+  publishable-key="pk_live_51UeyF5Ckm7qv5NZ73b9hCMjcfJujWQ1UtHVoOpCd1rrvTlMX1ppvT7hGrBtJEeDotIzfL18PimeHiU56E9mizstD00t8WnWWTV"
+>
+</stripe-buy-button>
+
+
+# Mailing address
+
+```
+Minnetonka Stop at Six
+5524 Dominick Drive
+Minnetonka, MN 55343
+```
+
+# Campaign information
+
+Minnetonka Stop at Six is registered as:
+
+* Minnesota Campaign Finance Board - `60098`
+* Minnesota Secretary of State Chapter 317A, File Number - `1630914800029`
+

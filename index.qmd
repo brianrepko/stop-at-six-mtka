@@ -87,4 +87,5 @@ ggplot(taxdata, aes(x=years, y=rates, fill=safety, color=future)) +
 There are lots of ways to support Minnetonka Stop at Six!
 
 You can donate, volunteer for various tasks, gather signatures, organize a "town hall", or request to receive updates.
-You can find an email form, donation information, and links to find out more on the [Resources & Contact page](./resources.html)
+You can find an email form and links to find out more on the [Resources & Contact page](./resources.html).
+You can find donation information and make a donation from our [Donations page](./donations.html).

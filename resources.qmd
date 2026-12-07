@@ -21,7 +21,6 @@ include-in-header:
         window.location.href = link;
       }
     </script>
-    <script async src="https://js.stripe.com/v3/buy-button.js"></script>
 form:
   id: interestForm
   action: "javascript:submitForm()"
@@ -55,19 +54,6 @@ form:
           value: "updates"
 ---
 
-# Donate
-
-Thank you!
-Minnetonka Stop at Six is taking donations via Stripe.
-If you click on the button, it will take you to the donation website.
-You can also send donations to the mailing address below.
-
-<stripe-buy-button
-  buy-button-id="buy_btn_1UiN4ZCkm7qv5NZ77tV9kvvQ"
-  publishable-key="pk_live_51UeyF5Ckm7qv5NZ73b9hCMjcfJujWQ1UtHVoOpCd1rrvTlMX1ppvT7hGrBtJEeDotIzfL18PimeHiU56E9mizstD00t8WnWWTV"
->
-</stripe-buy-button>
-
 # Get Involved
 
 Interested in helping with Minnetonka Stop at Six?
@@ -77,25 +63,10 @@ Use the form below to ask a question, express interest in volunteering, or learn
 
 # Social Media
 
+You can also find Minnetonka Stop at Six on social media at the following sites:
+
 * [Facebook](https://www.facebook.com/profile.php?id=61585776162686)
 * [Nextdoor](https://nextdoor.com/page-admin/ads-management/?profile_id=174444941)
-
-# Mailing address
-
-```
-Minnetonka Stop at Six
-5524 Dominick Drive
-Minnetonka, MN 55343
-```
-::: {.callout-note}
-## Campaign information
-
-Minnetonka Stop at Six is registered as
-
-* Minnesota Campaign Finance Board - `60098`
-* Minnesota Secretary of State File Number - `1630914800029`
-:::
-
 
 # Resources
 
@@ -104,6 +75,7 @@ We will continue to update this list with resources - please let us know if we a
 * [Minnesota Dept of Revenue Property Tax History Data](https://www.revenue.state.mn.us/property-tax-history-data)
 * [Minnetonka Budget project on Minnetonka Matters](https://www.minnetonkamatters.com/minnetonka-budget)
 * 2027
+  * [Nov 16, 2026 study session budget presentation](https://www.minnetonkamn.gov/home/showdocument?id=16633)
   * [Sep 16, 2026 budget and levy presentation](https://www.minnetonkamn.gov/home/showdocument?id=16587&t=639251462545898101)
   * [Aug 17, 2026 study session audio](https://eminnetonka.granicus.com/player/clip/3644?view_id=10)
 * 2026
