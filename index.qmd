@@ -68,7 +68,7 @@ taxdata <- tibble::tribble(
   2024, 7.5, T, F,
   2025, 7.3, T, F,
   2026, 7.9, T, F,
-  2027, 6.4, T, F,
+  2027, 6.3, T, F,
   2028, 7.4, T, T,
   2029, 4.4, F, T
 )
@@ -79,7 +79,7 @@ ggplot(taxdata, aes(x=years, y=rates, fill=safety, color=future)) +
   scale_color_manual(values = c('grey50', 'red')) +
   geom_text(aes(label=format(rates, nsmall=1)), lineheight = 0.7, vjust = -0.2, color='black') + 
   geom_hline(yintercept = 6, linetype = "dashed", color = "red") + 
-  labs(title="Levies Total - Year-over-Year % Increase", x = "Year", y = "% Increase", fill = "Public Safety Year?", color = "Future Year?")
+  labs(title="Levies Total - Year-over-Year % Increase", x = "Year", y = "% Increase", fill = "Public Safety Year?", color = "Estimated?")
 ```
 
 # What Can I Do?
